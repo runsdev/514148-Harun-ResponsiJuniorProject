@@ -450,18 +450,5 @@ namespace responsi
                 }
             }
         }
-
-        private void pictureBox1_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-            if (e.RowIndex >= 0)
-            {
-                dataGridView1_CellClick(sender, e);
-            }
-        }
     }
 }

@@ -226,6 +226,8 @@
             dataGridView1.Name = "dataGridView1";
             dataGridView1.Size = new Size(897, 150);
             dataGridView1.TabIndex = 0;
+            //dataGridView1.CellContentClick += dataGridView1_CellContentClick;
+            dataGridView1.CellClick += dataGridView1_CellClick;
             // 
             // button1
             // 
@@ -264,7 +266,6 @@
             pictureBox1.Size = new Size(100, 50);
             pictureBox1.TabIndex = 7;
             pictureBox1.TabStop = false;
-            pictureBox1.Click += pictureBox1_Click;
             // 
             // label9
             // 
